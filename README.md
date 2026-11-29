@@ -6,7 +6,7 @@
 
 **Abdullah** · Backend or systems engineer
 
-## I'm 23 years old. Frontend Web Developer
+## I'm 2 years old. Frontend Web Developer
 
 Building useful things and learning in public.
 
@@ -21,7 +21,6 @@ Building useful things and learning in public.
 - **[ATM-System-Java](https://github.com/SyedAbdullahQureshi/ATM-System-Java)** — Featured public work · ⭐ 0
 - **[DSA-Patterns-Roadmap](https://github.com/SyedAbdullahQureshi/DSA-Patterns-Roadmap)** — Featured public work · ⭐ 0
 
-## osimxon992@gmail.com
 
 <p align="center">
   <img src="https://www.gitskins.com/api/section/social?username=syedabdullahqureshi&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F189512897%3Fu%3Da98d731ff2744f4cc255c4cceb0853f353f6216d%26v%3D4" alt="syedabdullahqureshi social visual" />
