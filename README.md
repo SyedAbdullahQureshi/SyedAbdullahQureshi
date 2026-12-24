@@ -16,6 +16,7 @@ In the [sample policy](https://github.com/SyedAbdullahQureshi/Firewall-Rule-Anal
 
 | Project | What to try | Built with |
 | --- | --- | --- |
+| [Campus Connect](https://github.com/SyedAbdullahQureshi/Campus-Connect) | Follow a student from signing in to joining an event and messaging faculty. | Express, MySQL, Socket.IO |
 | [SecureLab Nexus](https://github.com/SyedAbdullahQureshi/SecureLab-Nexus) | Encrypt a sample file and check how the audit log records activity. | Python, Tkinter, AES-GCM |
 | [QueryGuard](https://github.com/SyedAbdullahQureshi/QUERYGUARD_AI-Powered-Web-Attack-Detector) | Follow a sample request from feature extraction to a threat report. | Flask, scikit-learn, SQLite |
 | [Smart Banking](https://github.com/SyedAbdullahQureshi/SmartBankingSystem-Java) | Compare the console and Swing interfaces to the same account service. | Java, Swing |
